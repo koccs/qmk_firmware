@@ -53,5 +53,11 @@
             "fileMatch": ["keymap.json"],
             "url": "./data/schemas/keymap.jsonschema"
         }
-    ]
+    ],
+    "workbench.colorCustomizations": {
+        "titleBar.activeBackground": "#074B17",
+        "titleBar.activeForeground": "#EEFDF1",
+        "titleBar.inactiveBackground": "#053610",
+        "titleBar.inactiveForeground": "#EEFDF1"
+    }
 }
